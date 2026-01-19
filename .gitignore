@@ -1,0 +1,16 @@
+# Terraform
+.terraform/
+*.tfstate
+*.tfstate.backup
+*.tfvars
+.terraform.lock.hcl
+
+# Credentials & Sensitive Data
+kubeconfig
+credentials-velero
+*.pem
+*.key
+
+# IDEs
+.vscode/
+.idea/
